@@ -1,0 +1,15 @@
+**[Senza Ritorno](Home)**
+
+- [Requisiti e Traccia](Requisiti-e-Traccia)
+- [Funzionalità](Funzionalità)
+- [Architettura](Architettura)
+- [Responsabilità delle Classi](Responsabilità-delle-Classi)
+- [Interfacce e Astrazioni](Interfacce-e-Astrazioni)
+- [Principi SOLID](Principi-SOLID)
+- [Persistenza dei Dati](Persistenza-dei-Dati)
+- [Interfaccia Grafica](Interfaccia-Grafica)
+- [Estendibilità](Estendibilità)
+- [Problemi e Soluzioni](Problemi-e-Soluzioni)
+- [Uso dell'AI](Uso-dell'AI)
+- [Miglioramenti Futuri](Miglioramenti-Futuri)
+- [Strumenti e Metodologie](Strumenti-e-Metodologie)
